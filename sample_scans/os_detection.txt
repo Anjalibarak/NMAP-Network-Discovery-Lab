@@ -1,0 +1,37 @@
+======================================================================
+[Example Output - Simulated Lab Target Environment]
+Nmap OS Detection Scan Output (-O)
+======================================================================
+
+# Nmap 7.94 scan initiated Mon Jul 27 12:10:00 2026 as: nmap -O -oN os_detection.txt 192.168.1.10
+Nmap scan report for 192.168.1.10
+Host is up (0.00045s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+80/tcp   open  http
+3306/tcp open  mysql
+MAC Address: 08:00:27:AA:BB:CC (Oracle VirtualBox Virtual NIC)
+
+Device type: general purpose
+Running: Linux 5.X
+OS CPE: cpe:/o:linux:linux_kernel:5.15
+OS details: Linux 5.15 (Ubuntu 22.04 LTS Kernel 5.15.0-60-generic)
+Network Distance: 1 hop
+
+TCP/IP fingerprint:
+OS:SCAN(V=7.94%E=4%D=7/27%OT=21%CT=1%CU=36762%PV=Y%DS=1%DC=D%G=Y%M=080027%T
+OS:M=64C6F123%P=x86_64-pc-linux-gnu)SEQ(SP=105%GCD=1%ISR=10B%TI=Z%CI=I%II=I
+OS:%TS=A)OPS(O1=M5B4ST11NW7%O2=M5B4ST11NW7%O3=M5B4NNT11NW7%O4=M5B4ST11NW7%O
+OS:5=M5B4ST11NW7%O6=M5B4ST11)WIN(W1=FE88%W2=FE88%W3=FE88%W4=FE88%W5=FE88%W6
+OS:=FE88)ECN(R=Y%DF=Y%T=40%W=FAF0%O=M5B4NNSNW7%CC=Y%Q=)T1(R=Y%DF=Y%T=40%S=O
+OS:%A=S+%F=AS%RD=0%Q=)T2(R=N)T3(R=N)T4(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=
+OS:0%Q=)T5(R=Y%DF=Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)T6(R=Y%DF=Y%T=40%W=0%
+OS:S=A%A=Z%F=R%O=%RD=0%Q=)T7(R=Y%DF=Y%T=40%W=0%S=Z%A=S+%F=AR%O=%RD=0%Q=)U1(
+OS:R=Y%DF=N%T=40%IPL=38%UN=0%RIPL=G%RID=G%RIPCK=G%RUCK=G%RUD=G)IE(R=Y%DFI=N
+OS:%T=40%CD=S)
+
+Nmap done: 1 IP address (1 host up) scanned in 4.31 seconds
+======================================================================
+[Sample Demonstration - End of Output]

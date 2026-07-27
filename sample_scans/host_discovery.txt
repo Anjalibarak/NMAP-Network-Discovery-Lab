@@ -1,0 +1,24 @@
+======================================================================
+[Example Output - Simulated Lab Target Environment]
+Nmap Host Discovery Scan Output (-sn)
+======================================================================
+
+# Nmap 7.94 scan initiated Mon Jul 27 12:00:00 2026 as: nmap -sn -oN host_discovery.txt 192.168.1.0/24
+Nmap scan report for 192.168.1.1 (Lab Router / Gateway)
+Host is up (0.0012s latency).
+MAC Address: 00:11:22:33:44:55 (Simulated Router Vendor)
+
+Nmap scan report for 192.168.1.10 (Lab Web Server)
+Host is up (0.00045s latency).
+MAC Address: 08:00:27:AA:BB:CC (Oracle VirtualBox Virtual NIC)
+
+Nmap scan report for 192.168.1.50 (Lab Database Host)
+Host is up (0.00062s latency).
+MAC Address: 08:00:27:DD:EE:FF (Oracle VirtualBox Virtual NIC)
+
+Nmap scan report for 192.168.1.100 (Lab Workstation)
+Host is up (0.00030s latency).
+
+Nmap done: 256 IP addresses (4 hosts up) scanned in 2.14 seconds
+======================================================================
+[Sample Demonstration - End of Output]

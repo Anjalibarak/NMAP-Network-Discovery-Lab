@@ -1,0 +1,38 @@
+======================================================================
+[Example Output - Simulated Lab Target Environment]
+Nmap Service & Version Enumeration Scan Output (-sV -sC)
+======================================================================
+
+# Nmap 7.94 scan initiated Mon Jul 27 12:05:00 2026 as: nmap -sV -sC -p 21,22,80,443,3306 -oN service_scan.txt 192.168.1.10
+Nmap scan report for 192.168.1.10
+Host is up (0.00045s latency).
+Not shown: 995 closed tcp ports (reset)
+
+PORT     STATE SERVICE  VERSION
+21/tcp   open  ftp      vsftpd 2.3.4
+| ftp-anon: Anonymous FTP login allowed (FTP code 230)
+|_ftp-syst: STAT: FTP server status ok
+22/tcp   open  ssh      OpenSSH 8.9p1 Ubuntu 3ubuntu0.1 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 3a:4b:5c:6d:7e:8f:90:1a:2b:3c:4d:5e:6f:70:81:92 (ECDSA)
+|_  256 b1:c2:d3:e4:f5:a6:b7:c8:d9:e0:f1:a2:b3:c4:d5:e6 (ED25519)
+80/tcp   open  http     Apache httpd 2.4.52 ((Ubuntu))
+|_http-title: Lab Demonstration Portal - Security Auditing
+|_http-server-header: Apache/2.4.52 (Ubuntu)
+443/tcp  open  ssl/http Apache httpd 2.4.52 ((Ubuntu))
+|_http-title: Secure Lab Portal
+| ssl-cert: Subject: commonName=lab.local/organizationName=Educational Lab
+|_Not valid before: 2026-01-01T00:00:00  Not valid after: 2027-01-01T00:00:00
+3306/tcp open  mysql    MySQL 8.0.32-0ubuntu0.22.04.2
+| mysql-info: 
+|   Protocol: 10
+|   Version: 8.0.32-0ubuntu0.22.04.2
+|   Capabilities: 65535
+|_  Status: Autocommit
+
+MAC Address: 08:00:27:AA:BB:CC (Oracle VirtualBox Virtual NIC)
+Service Info: OS: Linux; CPE: cpe:/o:canonical:ubuntu_linux
+
+Nmap done: 1 IP address (1 host up) scanned in 7.82 seconds
+======================================================================
+[Sample Demonstration - End of Output]
